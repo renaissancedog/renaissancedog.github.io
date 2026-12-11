@@ -11,10 +11,10 @@
         Hello! I’m William, a high school senior who loves to learn about our
         world.
         <br /> <br />
-        I'm extremely interested in all types of mathematics. Beyond the typical high-school
-        curriculum, I enjoy studying all sorts of advanced math, such as combinatorics,
-        number theory, and probability. I have also qualified for the AIME three times
-        and won awards competing in various math competitions (such as the AMC series,
+        I'm extremely interested in mathematics. Beyond the typical high-school curriculum,
+        I enjoy studying all sorts of advanced math, such as combinatorics, number
+        theory, and probability. I have also qualified for the AIME four times and
+        won awards competing in various math competitions (such as the AMC series,
         the Stanford Math Tournament, and UIL.)
         <br /> <br />
         I like to create things that bring ideas to life, from circuits to webscrapers
@@ -30,10 +30,9 @@
         learning in general.
         <br /> <br />
         Outside of my adventures in STEM, you’ll probably find me practicing my violin,
-        exercising, reading, watching YouTube (3Blue1Brown, Wendover, and Jet Lag
-        are my favorite channels), or spending time in nature. In the future, I hope
-        to study something STEM-related in college, and eventually become a scientist
-        or engineer to create the ideas that make our world a better place.
+        exercising, reading, or spending time in nature. In the future, I hope to
+        become a scientist or engineer and create the ideas that make our world a
+        better place.
       </p>
     </div>
     <img

@@ -12,11 +12,11 @@
   <div class="space-x-12">
     <a aria-label="my GitHub" href="https://github.com/renaissancedog">
       <iconify-icon icon="skill-icons:github-dark" width="64" height="64"
-      ></iconify-icon></a
-    >
+      ></iconify-icon>
+    </a>
     <a aria-label="My Resume" href="Resume-WilliamLiu.pdf">
       <iconify-icon icon="material-symbols:docs" width="64" height="64"
-      ></iconify-icon></a
-    >
+      ></iconify-icon>
+    </a>
   </div>
 </div>
